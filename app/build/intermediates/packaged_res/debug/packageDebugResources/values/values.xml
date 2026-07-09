@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="ic_launcher_background">#006A6B</color>
+    <string name="add_item_cancel">Annulla</string>
+    <string name="add_item_cd">Aggiungi oggetto</string>
+    <string name="add_item_name_label">Nome</string>
+    <string name="add_item_save">Salva</string>
+    <string name="add_item_title">Aggiungi</string>
+    <string name="app_name">AcademyTest</string>
+    <string name="delete_item_cd">Elimina oggetto</string>
+    <string name="detail_favorite_label">Preferito</string>
+    <string name="detail_name_label">Nome</string>
+    <string name="detail_section_title">Oggetto</string>
+    <string name="empty_items_button">Aggiungi oggetto</string>
+    <string name="empty_items_description">Aggiungi un oggetto dalla barra in alto.</string>
+    <string name="empty_items_title">Nessun oggetto</string>
+    <string name="favorite_add">Aggiungi ai preferiti</string>
+    <string name="favorite_remove">Rimuovi dai preferiti</string>
+    <string name="items_title">Oggetti</string>
+    <string name="nav_back_cd">Indietro</string>
+    <string name="status_favorite">Preferito</string>
+    <string name="status_not_favorite">Non preferito</string>
+    <style name="Theme.AcademyTest" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+    </style>
+</resources>
