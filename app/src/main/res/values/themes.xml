@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Minimal pre-Compose bootstrap theme referenced from the manifest.
+        Real theming (colors, typography, dark mode) happens at runtime in
+        ui/theme/Theme.kt via MaterialTheme - this only covers the brief
+        window/status-bar styling before Compose takes over, so it
+        deliberately has no Material Components library dependency.
+    -->
+    <style name="Theme.AcademyTest" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+    </style>
+</resources>
