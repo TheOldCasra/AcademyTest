@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only used by the adaptive launcher icon background - all in-app
+         theming lives in ui/theme/Color.kt as Compose Color values. -->
+    <color name="ic_launcher_background">#006A6B</color>
+</resources>

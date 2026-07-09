@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- English alternate. Not present in the iOS source (which hardcoded
+         Italian) - added to demonstrate Android's resource-qualifier
+         localization system now that the strings live in strings.xml
+         instead of being hardcoded again in Kotlin. -->
+
+    <string name="app_name">AcademyTest</string>
+
+    <string name="items_title">Items</string>
+    <string name="add_item_cd">Add item</string>
+    <string name="empty_items_title">No items</string>
+    <string name="empty_items_description">Add an item from the bar above.</string>
+    <string name="empty_items_button">Add item</string>
+
+    <string name="add_item_title">Add</string>
+    <string name="add_item_cancel">Cancel</string>
+    <string name="add_item_save">Save</string>
+    <string name="add_item_name_label">Name</string>
+
+    <string name="detail_section_title">Item</string>
+    <string name="detail_name_label">Name</string>
+    <string name="detail_favorite_label">Favorite</string>
+    <string name="delete_item_cd">Delete item</string>
+    <string name="nav_back_cd">Back</string>
+
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+
+    <string name="status_favorite">Favorite</string>
+    <string name="status_not_favorite">Not favorite</string>
+</resources>

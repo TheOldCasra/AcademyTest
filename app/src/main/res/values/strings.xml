@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default (Italian) strings - matches the iOS source, which hardcoded
+         Italian UI text directly rather than using a Localizable.strings
+         catalog. Porting them into string resources (rather than
+         hardcoding them again in Kotlin) is itself a small improvement:
+         it's what makes the values-en/ alternate below possible at all. -->
+
+    <string name="app_name">AcademyTest</string>
+
+    <!-- ItemsListScreen (Views/ItemsListView.swift) -->
+    <string name="items_title">Oggetti</string>
+    <string name="add_item_cd">Aggiungi oggetto</string>
+    <string name="empty_items_title">Nessun oggetto</string>
+    <string name="empty_items_description">Aggiungi un oggetto dalla barra in alto.</string>
+    <string name="empty_items_button">Aggiungi oggetto</string>
+
+    <!-- AddItemSheet (Views/AddItemView.swift) -->
+    <string name="add_item_title">Aggiungi</string>
+    <string name="add_item_cancel">Annulla</string>
+    <string name="add_item_save">Salva</string>
+    <string name="add_item_name_label">Nome</string>
+
+    <!-- ItemDetailScreen (Views/ItemDetailView.swift) -->
+    <string name="detail_section_title">Oggetto</string>
+    <string name="detail_name_label">Nome</string>
+    <string name="detail_favorite_label">Preferito</string>
+    <string name="delete_item_cd">Elimina oggetto</string>
+    <!-- Android-only addition: NavigationSplitView drew iOS's back chevron
+         for free; Navigation-Compose needs an explicit one. -->
+    <string name="nav_back_cd">Indietro</string>
+
+    <!-- FavoriteButton (Views/FavoriteButton.swift) -->
+    <string name="favorite_add">Aggiungi ai preferiti</string>
+    <string name="favorite_remove">Rimuovi dai preferiti</string>
+
+    <!-- ItemRow (Views/ItemRowView.swift) -->
+    <string name="status_favorite">Preferito</string>
+    <string name="status_not_favorite">Non preferito</string>
+</resources>
